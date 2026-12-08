@@ -7,13 +7,15 @@ layout: default
   <p>{{ site.tagline }}</p>
 </section>
 
-{% assign courses = site.posts | group_by: "course" | sort: "name" %}
+{% assign course_names = site.courses | default: "" %}
+{% assign post_courses = site.posts | map: "course" | uniq %}
+{% for c in post_courses %}{% unless course_names contains c %}{% if c %}{% assign course_names = course_names | push: c %}{% endif %}{% endunless %}{% endfor %}
 
 <section class="posts">
   {% if site.posts.size > 0 %}
   <div class="filters" role="group" aria-label="Filter by course">
     <button type="button" class="filter is-active" data-course="all">All</button>
-    {% for c in courses %}<button type="button" class="filter" data-course="{{ c.name | slugify }}">{{ c.name }}</button>{% endfor %}
+    {% for c in course_names %}<button type="button" class="filter" data-course="{{ c | slugify }}">{{ c }}</button>{% endfor %}
   </div>
 
   <ul class="post-list">
@@ -25,10 +27,12 @@ layout: default
     </li>
     {% endfor %}
   </ul>
+  <p class="empty-filter muted" hidden>No questions for this course yet. They're coming soon.</p>
   {% else %}
   <div class="empty-state">
     <p class="label">Coming soon</p>
-    <p class="question">The first question is on its way.</p>
+    <p class="question">The first questions are on their way.</p>
+    <p class="starting">Starting with {% for c in course_names %}<span class="course-chip">{{ c }}</span>{% unless forloop.last %} and {% endunless %}{% endfor %}.</p>
   </div>
   {% endif %}
 </section>

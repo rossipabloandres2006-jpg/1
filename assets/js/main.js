@@ -5,8 +5,13 @@ document.querySelectorAll('.filter').forEach(function (button) {
     document.querySelectorAll('.filter').forEach(function (b) {
       b.classList.toggle('is-active', b === button);
     });
+    var visible = 0;
     document.querySelectorAll('.post-list li').forEach(function (item) {
-      item.hidden = course !== 'all' && item.dataset.course !== course;
+      var show = course === 'all' || item.dataset.course === course;
+      item.hidden = !show;
+      if (show) visible++;
     });
+    var empty = document.querySelector('.empty-filter');
+    if (empty) empty.hidden = visible > 0;
   });
 });

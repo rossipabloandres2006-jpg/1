@@ -185,3 +185,14 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--peach); outline
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Courses without questions yet */
+.starting { margin: 14px 0 0; color: var(--muted); }
+.course-chip {
+  display: inline-block; font-weight: 600; color: var(--peach);
+  background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 2px 12px;
+}
+.course-empty {
+  margin: 12px 0 0; padding: 16px 20px; color: var(--muted);
+  background: var(--card); border: 1.5px dashed var(--line); border-radius: 14px;
+}

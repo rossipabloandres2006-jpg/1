@@ -30,8 +30,9 @@ Separate paragraphs with an empty line. Use **bold** and *italics* if you like.
 ```
 
 - `title`: the question itself.
-- `course`: the course it came from. Each course gets a filter button on the home page
-  and a section on the Courses page automatically.
+- `course`: the course it came from, for example `Macroeconomics` or `Econometrics`.
+  Use the same spelling as in the `courses:` list in `_config.yml`. To add a new course,
+  add its name to that list: it then gets a filter button and a section on the Courses page.
 - `status`: `open`, or `answered` once you've figured it out.
 
 There's a full example in `_drafts/example-question.md`. Files in `_drafts/` are never published.

@@ -8,19 +8,25 @@ permalink: /courses/
   <p>Every question comes from something I'm studying. Here they are, grouped by course.</p>
 </section>
 
-{% assign courses = site.posts | group_by: "course" | sort: "name" %}
-{% for c in courses %}
-<section class="course-group">
-  <h2>{{ c.name | default: "Other" }} <span class="count">{{ c.items.size }}</span></h2>
+{% assign course_names = site.courses | default: "" %}
+{% assign post_courses = site.posts | map: "course" | uniq %}
+{% for c in post_courses %}{% unless course_names contains c %}{% if c %}{% assign course_names = course_names | push: c %}{% endif %}{% endunless %}{% endfor %}
+
+{% for name in course_names %}
+{% assign items = site.posts | where: "course", name %}
+<section class="course-group" id="{{ name | slugify }}">
+  <h2>{{ name }} <span class="count">{{ items.size }}</span></h2>
+  {% if items.size > 0 %}
   <ul class="question-list">
-    {% for post in c.items %}
+    {% for post in items %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
       <span class="status status-{{ post.status | default: 'open' }}">{{ post.status | default: 'open' }}</span>
     </li>
     {% endfor %}
   </ul>
+  {% else %}
+  <p class="course-empty">The first questions for this course are coming soon.</p>
+  {% endif %}
 </section>
-{% else %}
-<p class="muted">No questions yet.</p>
 {% endfor %}
