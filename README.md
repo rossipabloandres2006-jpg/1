@@ -1,4 +1,4 @@
-# Open Questions
+# daylife
 
 A small, minimal blog for ideas and tricky questions about **politics**, **life** and **economics**.
 It's built with [Jekyll](https://jekyllrb.com), which GitHub Pages supports out of the box,
