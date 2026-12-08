@@ -12,7 +12,8 @@ tagline: >-
 
 # Leave empty when the site is served from the root of a domain.
 # On GitHub Pages for a repository called "1", it is "/1".
-baseurl: ""
+baseurl: "/1"
+url: "https://rossipabloandres2006-jpg.github.io"
 
 permalink: /:year/:month/:title/
 markdown: kramdown
