@@ -17,4 +17,14 @@ convenient. Usually those doubts disappear into my notes. Here I write them down
 Soon you'll be able to answer these questions and open debates about them. Until then,
 this is my public notebook of things I'm still trying to figure out.
 
+## Why "Assume a Can Opener"?
+
+It comes from an old joke. A physicist, a chemist and an economist are stranded on an island
+with a can of food and no way to open it. The physicist suggests smashing it on a rock. The
+chemist suggests heating it until it bursts. The economist says: *"First, assume we have a
+can opener."*
+
+Economics is full of useful assumptions, but sometimes the most interesting question is
+whether the can opener really exists. That's what this blog is about.
+
 </div>
