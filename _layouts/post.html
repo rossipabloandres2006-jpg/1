@@ -12,13 +12,15 @@ layout: default
   </div>
 
   <aside class="question-box">
-    <p class="label">Your answer</p>
+    <p class="label">What do you think?</p>
     <p class="question">Answers and debates are coming soon.</p>
-    <p class="note">Soon you'll be able to answer this question and discuss it with other readers right here.</p>
+    <p class="note">Soon you'll be able to share your answer right here. Every view is welcome, especially if it's different from mine.</p>
   </aside>
 
+  {% if page.previous or page.next %}
   <nav class="post-nav">
     {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
     {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
   </nav>
+  {% endif %}
 </article>
