@@ -7,7 +7,7 @@ permalink: /about/
 
 # About
 
-Hi, I'm **Your Name**. I study **Economics & Business Economics at Utrecht University**
+Hi, I'm **Pablo**. I study **Economics & Business Economics at Utrecht University**
 in the Netherlands, with a minor in data science.
 
 Every day in my courses I run into questions I can't fully answer: a model that doesn't
