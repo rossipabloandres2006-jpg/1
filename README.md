@@ -1,44 +1,61 @@
-# R for Data Science: study repository
+# Open Questions
 
-My workspace for learning R during my data science minor.
+A small, minimal blog for ideas and tricky questions about **politics**, **life** and **economics**.
+It's built with [Jekyll](https://jekyllrb.com), which GitHub Pages supports out of the box,
+so you write posts as plain text files and GitHub turns them into a website.
 
-## Getting started
+## Make it yours
 
-1. Install **R**: https://cran.r-project.org
-2. Install **RStudio Desktop** (the usual editor for R): https://posit.co/download/rstudio-desktop/
-3. Clone this repository, then open `r-data-science.Rproj` in RStudio.
-   Opening the project sets the working directory, so paths like `data/students.csv` work.
-4. Open a script in `scripts/` and run it line by line with **Ctrl+Enter** (**Cmd+Enter** on Mac).
+1. Open `_config.yml` and change `title`, `author`, `description` and `tagline`.
+2. Rewrite `about.md` with your own introduction.
+3. Replace the three example posts in `_posts/` with your own ideas.
 
-## Structure
+## Write a new post
 
-```
-.
-├── r-data-science.Rproj      RStudio project file
-├── data/
-│   └── students.csv          small practice dataset (made up)
-├── scripts/
-│   ├── 01_basics.R           variables, types, logic, loops, functions
-│   ├── 02_vectors_and_data_frames.R
-│   ├── 03_import_and_explore.R   read a CSV, summaries, groups, a linear model
-│   └── 04_visualization.R    histogram, boxplot, bar chart, scatter plot
-└── output/                   plots and results (not committed to git)
-```
+Create a file in `_posts/` named `YEAR-MONTH-DAY-short-title.md`, for example
+`_posts/2026-12-10-should-voting-be-mandatory.md`:
 
-The scripts use only base R, so they run without installing any packages.
+```markdown
+---
+layout: post
+title: Should voting be mandatory?
+categories: [politics]
+question: If voting were mandatory, would democracy become stronger or just noisier?
+---
 
-## Useful packages to install later
-
-```r
-install.packages(c("tidyverse", "readxl", "rmarkdown"))
+Write your post here. Separate paragraphs with an empty line.
+Use **bold**, *italics* and > quotes if you like.
 ```
 
-- **tidyverse**: `dplyr` (data manipulation), `ggplot2` (plots), `readr`, `tidyr` and more
-- **readxl**: read Excel files
-- **rmarkdown**: reports that combine code, results and text
+- `categories`: one or more of `politics`, `life`, `economics`.
+- `question`: the tricky question shown in a box at the end of the post. It also appears
+  on the Questions page and in the random question card on the home page.
 
-## Resources
+## Add a quick question
 
-- *R for Data Science* (free online book): https://r4ds.hadley.nz
-- RStudio cheatsheets: https://posit.co/resources/cheatsheets/
-- In R, `?function_name` opens the help page for any function
+For a question that doesn't need a whole post, add two lines to `_data/questions.yml`:
+
+```yaml
+- question: Is it fair to inherit wealth you did nothing to earn?
+  topic: economics
+```
+
+## Publish it with GitHub Pages (free)
+
+1. On GitHub, open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, pick the branch that
+   holds the site, and the `/ (root)` folder, then **Save**.
+3. In `_config.yml`, set `baseurl: "/1"` (the repository's name).
+4. After a minute or two the site is live at `https://<your-username>.github.io/1/`.
+
+On a free GitHub account, Pages only works for **public** repositories.
+
+## Preview on your computer (optional)
+
+Install Ruby and Jekyll (see https://jekyllrb.com/docs/installation/), then run:
+
+```bash
+jekyll serve
+```
+
+and open http://localhost:4000.

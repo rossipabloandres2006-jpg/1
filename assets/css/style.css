@@ -1,0 +1,149 @@
+/* ------------------------------------------------------------
+   Open Questions: clean and minimal
+   ------------------------------------------------------------ */
+:root {
+  --bg: #fdfcfa;
+  --text: #1c1b19;
+  --muted: #6f6b64;
+  --line: #e7e3dc;
+  --accent: #b4462f;
+  --soft: #f4f1ec;
+
+  --politics: #2f5d8a;
+  --life: #4c7a4a;
+  --economics: #a3672a;
+
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161514;
+    --text: #ece9e4;
+    --muted: #9d988f;
+    --line: #2d2b28;
+    --accent: #e0765d;
+    --soft: #1f1e1c;
+    --politics: #82aedb;
+    --life: #94c08f;
+    --economics: #dba66d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+.wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+
+/* Header & footer */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding-top: 22px; padding-bottom: 22px;
+}
+.site-title { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; text-decoration: none; }
+nav { display: flex; gap: 22px; font-size: 0.92rem; }
+nav a { color: var(--muted); text-decoration: none; }
+nav a[aria-current="page"], nav a:hover { color: var(--text); }
+
+main.wrap { padding-top: 56px; padding-bottom: 72px; }
+
+.site-footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; }
+.site-footer .wrap { padding-top: 24px; padding-bottom: 32px; }
+
+/* Typography */
+h1, h2 { font-family: var(--serif); font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; }
+h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); margin: 0 0 16px; }
+h2 { font-size: 1.45rem; margin: 0 0 8px; }
+
+.intro { margin-bottom: 48px; }
+.intro h1 em { font-style: italic; color: var(--accent); }
+.intro p { color: var(--muted); margin: 0; }
+
+.label {
+  margin: 0 0 8px; font-size: 0.75rem; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent);
+}
+.question { font-family: var(--serif); font-size: 1.35rem; line-height: 1.4; margin: 0; }
+
+/* Topic tags */
+.tag {
+  font-family: var(--sans);
+  display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted); margin-right: 10px;
+}
+.tag-politics  { color: var(--politics); }
+.tag-life      { color: var(--life); }
+.tag-economics { color: var(--economics); }
+
+.meta { margin: 0 0 6px; font-size: 0.82rem; color: var(--muted); }
+
+/* Random question card */
+.random-question {
+  background: var(--soft); border-left: 3px solid var(--accent);
+  padding: 26px 28px; margin-bottom: 56px; border-radius: 2px;
+}
+.random-question .question { transition: opacity 0.25s ease; }
+.random-question .question.fading { opacity: 0; }
+.rq-footer { display: flex; align-items: center; gap: 16px; margin-top: 18px; flex-wrap: wrap; font-size: 0.9rem; }
+.rq-footer .tag { margin-right: auto; }
+
+button {
+  font: inherit; font-size: 0.88rem; cursor: pointer; color: var(--text);
+  background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px;
+}
+button:hover { border-color: var(--text); }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Post list */
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+.filter.is-active { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list li { padding: 26px 0; border-top: 1px solid var(--line); }
+.post-list li:last-child { border-bottom: 1px solid var(--line); }
+.post-list h2 a { text-decoration: none; }
+.excerpt { margin: 0; color: var(--muted); }
+.empty { color: var(--muted); }
+
+/* Single post */
+.post-header { margin-bottom: 32px; }
+.prose { font-family: var(--serif); font-size: 1.2rem; line-height: 1.7; }
+.prose p { margin: 0 0 1.2em; }
+.prose h1 { font-family: var(--serif); }
+.prose blockquote { margin: 1.5em 0; padding-left: 20px; border-left: 2px solid var(--line); color: var(--muted); font-style: italic; }
+
+.question-box { margin: 48px 0; padding: 26px 28px; background: var(--soft); border-left: 3px solid var(--accent); }
+
+.post-nav {
+  display: flex; justify-content: space-between; gap: 24px;
+  padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.9rem;
+}
+.post-nav a { color: var(--muted); text-decoration: none; }
+.post-nav a:last-child { text-align: right; }
+
+/* Questions page */
+.question-group { margin-bottom: 44px; }
+.question-group h2 .tag { font-size: 0.8rem; }
+.question-list { padding-left: 22px; margin: 12px 0 0; }
+.question-list li { font-family: var(--serif); font-size: 1.18rem; margin-bottom: 16px; padding-left: 4px; }
+.question-list li::marker { color: var(--muted); font-family: var(--sans); font-size: 0.85rem; }
+.from { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

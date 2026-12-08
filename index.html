@@ -1,0 +1,46 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>Ideas and tricky questions about <em>politics</em>, <em>life</em> and <em>economics</em>.</h1>
+  <p>{{ site.tagline }}</p>
+</section>
+
+<section class="random-question" aria-live="polite">
+  <p class="label">Think about this</p>
+  <p class="question" id="rq-text">Loading a question…</p>
+  <div class="rq-footer">
+    <span class="tag" id="rq-topic"></span>
+    <a id="rq-link" href="#" hidden>Read the post →</a>
+    <button type="button" id="rq-next">Another one</button>
+  </div>
+</section>
+
+<section class="posts">
+  <div class="filters" role="group" aria-label="Filter by topic">
+    <button type="button" class="filter is-active" data-topic="all">All</button>
+    {% for t in site.topics %}<button type="button" class="filter" data-topic="{{ t }}">{{ t | capitalize }}</button>{% endfor %}
+  </div>
+
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li data-topics="{{ post.categories | join: ' ' }}">
+      <p class="meta">
+        {% for c in post.categories %}<span class="tag tag-{{ c }}">{{ c }}</span>{% endfor %}
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+      </p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="excerpt">{{ post.excerpt | strip_html | truncate: 180 }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="empty" hidden>Nothing here yet.</p>
+</section>
+
+{% assign question_posts = site.posts | where_exp: "p", "p.question" %}
+<script id="questions-data" type="application/json">
+{
+  "posts": [{% for post in question_posts %}{"q": {{ post.question | jsonify }}, "topic": {{ post.categories.first | jsonify }}, "url": {{ post.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}],
+  "extra": {{ site.data.questions | jsonify }}
+}
+</script>

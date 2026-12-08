@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<article class="post">
+  <header class="post-header">
+    <p class="meta">
+      {% for c in page.categories %}<span class="tag tag-{{ c }}">{{ c }}</span>{% endfor %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+    </p>
+    <h1>{{ page.title }}</h1>
+  </header>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% if page.question %}
+  <aside class="question-box">
+    <p class="label">The tricky question</p>
+    <p class="question">{{ page.question }}</p>
+  </aside>
+  {% endif %}
+
+  <nav class="post-nav">
+    {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} →</a>{% endif %}
+  </nav>
+</article>
