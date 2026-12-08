@@ -4,17 +4,20 @@
 title: daylife
 author: Your Name
 description: >-
-  Ideas and tricky questions about politics, life and economics.
-  No easy answers here, only better questions.
+  An economics student at Utrecht University writing about studying in the
+  Netherlands, and the tricky questions about politics, life and economics behind it.
 
 # Leave empty when the site is served from the root of a domain.
 # On GitHub Pages for a repository called "1", it is "/1".
 baseurl: ""
 
-# The categories you write about (used for the filter buttons)
-tagline: No easy answers here, only better questions. Pick one and argue the side you disagree with.
+tagline: >-
+  Notes from studying Economics &amp; Business Economics at Utrecht University,
+  and the tricky questions that come with it. No easy answers here, only better questions.
 
+# The categories you write about (used for the filter buttons)
 topics:
+  - university
   - politics
   - life
   - economics

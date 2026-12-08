@@ -9,6 +9,7 @@
   --accent: #b4462f;
   --soft: #f4f1ec;
 
+  --university: #8a3f6e;
   --politics: #2f5d8a;
   --life: #4c7a4a;
   --economics: #a3672a;
@@ -25,6 +26,7 @@
     --line: #2d2b28;
     --accent: #e0765d;
     --soft: #1f1e1c;
+    --university: #d993bf;
     --politics: #82aedb;
     --life: #94c08f;
     --economics: #dba66d;
@@ -86,6 +88,7 @@ h2 { font-size: 1.45rem; margin: 0 0 8px; }
   display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
   text-transform: uppercase; color: var(--muted); margin-right: 10px;
 }
+.tag-university { color: var(--university); }
 .tag-politics  { color: var(--politics); }
 .tag-life      { color: var(--life); }
 .tag-economics { color: var(--economics); }

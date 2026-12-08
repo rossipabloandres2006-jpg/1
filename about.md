@@ -7,13 +7,15 @@ permalink: /about/
 
 # About
 
-Hi, I'm **Your Name**. I'm a student with a minor in data science, and I like
-questions that don't have a clean answer.
+Hi, I'm **Your Name**. I study **Economics & Business Economics at Utrecht University**
+in the Netherlands, with a minor in data science.
 
-This blog is where I write down ideas about **politics**, **life** and **economics**,
-and the tricky questions behind them. I'm not trying to convince anyone. I'm trying to
-think more clearly, and sometimes the best way to do that is to argue with myself in public.
+This blog is about that experience: what it's really like to study economics at a Dutch
+university, from the courses and the teaching style to daily life in Utrecht. If you're
+thinking about studying here, I hope it gives you an honest picture.
 
-If a post makes you disagree, good. That's the point.
+Studying economics also means running into questions that don't have a clean answer, about
+**politics**, **life** and the **economy** itself. I write those down here too. I'm not trying
+to convince anyone, just to think more clearly. If a post makes you disagree, good.
 
 </div>

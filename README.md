@@ -1,6 +1,7 @@
 # daylife
 
-A small, minimal blog for ideas and tricky questions about **politics**, **life** and **economics**.
+A small, minimal blog about studying Economics & Business Economics at Utrecht University,
+and the tricky questions about **politics**, **life** and **economics** that come with it.
 It's built with [Jekyll](https://jekyllrb.com), which GitHub Pages supports out of the box,
 so you write posts as plain text files and GitHub turns them into a website.
 
@@ -27,9 +28,15 @@ Write your post here. Separate paragraphs with an empty line.
 Use **bold**, *italics* and > quotes if you like.
 ```
 
-- `categories`: one or more of `politics`, `life`, `economics`.
+- `categories`: one or more of `university`, `politics`, `life`, `economics`.
 - `question`: the tricky question shown in a box at the end of the post. It also appears
   on the Questions page and in the random question card on the home page.
+
+## Drafts
+
+Files in `_drafts/` are not published. There's one waiting for you,
+`_drafts/my-first-year-at-utrecht.md`, with prompts to help you write about your
+experience at Utrecht University. Move it to `_posts/` (with a date in the name) when it's ready.
 
 ## Add a quick question
 
