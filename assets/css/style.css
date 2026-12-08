@@ -1,23 +1,23 @@
 /* ------------------------------------------------------------
-   daylife: slate blue and burgundy
+   daylife: burgundy, with slate blue
    Change the colours and fonts in :root below.
    ------------------------------------------------------------ */
 :root {
-  --bg: #f3f5f8;          /* page background: cool light grey */
+  --bg: #f5f6f7;          /* page background: light grey */
   --card: #ffffff;        /* cards */
-  --text: #1a2233;        /* main text: navy charcoal */
-  --muted: #5e6878;       /* secondary text */
-  --line: #dbe2eb;        /* borders */
-  --accent: #2b4c7e;      /* main colour: slate blue */
-  --accent-soft: #e2e9f3; /* light blue backgrounds */
-  --box: #2b4c7e;         /* "What do you think?" box */
-  --box-text: #ffffff;
-  --peach: #7a1f2b;       /* second colour: burgundy */
-  --peach-soft: #f4e6e8;  /* light burgundy backgrounds */
+  --text: #1c1f24;        /* main text: charcoal */
+  --muted: #626873;       /* secondary text */
+  --line: #dfe2e6;        /* borders */
+  --accent: #7a1f2b;      /* main colour: burgundy */
+  --accent-soft: #f4e8ea; /* light burgundy backgrounds */
+  --peach: #3a5577;       /* second colour: slate blue */
+  --peach-soft: #e7ecf2;  /* light slate backgrounds */
+  --box: #e7ecf2;         /* "What do you think?" box */
+  --box-text: #1c1f24;
   --open: #7a1f2b;
-  --open-bg: #f4e6e8;
-  --answered: #2b4c7e;
-  --answered-bg: #e2e9f3;
+  --open-bg: #f4e8ea;
+  --answered: #3a5577;
+  --answered-bg: #e7ecf2;
 
   --heading: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
   --body: "DM Sans", system-ui, -apple-system, sans-serif;
@@ -26,21 +26,21 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #131822;
-    --card: #1a2130;
-    --text: #e7ebf2;
-    --muted: #9aa4b3;
-    --line: #273042;
-    --accent: #8eb0e3;
-    --accent-soft: #1e2a3e;
-    --box: #233a5e;
-    --box-text: #eef2f8;
-    --peach: #e07b89;
-    --peach-soft: #3a1f27;
+    --bg: #15171b;
+    --card: #1d2026;
+    --text: #e9ebee;
+    --muted: #a0a6b0;
+    --line: #2c3038;
+    --accent: #e07b89;
+    --accent-soft: #3a1f27;
+    --peach: #8eb0e3;
+    --peach-soft: #1f2a3b;
+    --box: #1f2a3b;
+    --box-text: #e9ebee;
     --open: #ec909c;
     --open-bg: #3a1f27;
     --answered: #8eb0e3;
-    --answered-bg: #1e2a3e;
+    --answered-bg: #1f2a3b;
   }
 }
 
@@ -62,7 +62,6 @@ a:hover { color: var(--accent); }
 .wrap { max-width: 700px; margin: 0 auto; padding: 0 24px; }
 
 /* Header */
-body { border-top: 5px solid var(--accent); }
 .site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap {
   display: flex; align-items: center; justify-content: space-between;
@@ -104,7 +103,7 @@ h2 { font-size: 1.35rem; margin: 0 0 6px; }
   border-radius: 999px; font-size: 0.9rem !important; font-weight: 600;
 }
 mark {
-  color: var(--peach); background: linear-gradient(transparent 62%, var(--peach-soft) 62%);
+  color: var(--accent); background: linear-gradient(transparent 62%, var(--peach-soft) 62%);
   padding: 0 4px; border-radius: 4px;
 }
 
@@ -116,7 +115,7 @@ mark {
 
 /* Course label and status badge */
 .meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; font-size: 0.85rem; color: var(--muted); }
-.course { font-weight: 600; color: var(--accent); }
+.course { font-weight: 600; color: var(--peach); }
 .status {
   font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; line-height: 1;
   padding: 5px 10px; border-radius: 999px;
@@ -129,8 +128,8 @@ mark {
   background: var(--accent-soft); border-radius: var(--radius); padding: 28px 30px;
 }
 .question-box { margin: 48px 0; background: var(--box); color: var(--box-text); }
-.question-box .label { color: var(--box-text); opacity: 0.75; }
-.question-box .note { margin: 10px 0 0; color: var(--box-text); opacity: 0.8; font-size: 0.95rem; }
+.question-box .label { color: var(--peach); }
+.question-box .note { margin: 10px 0 0; color: var(--muted); font-size: 0.95rem; }
 .muted { color: var(--muted); }
 
 /* Buttons and filters */
