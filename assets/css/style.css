@@ -1,42 +1,46 @@
 /* ------------------------------------------------------------
-   daylife: warm, friendly and minimal
+   daylife: slate blue and burgundy
    Change the colours and fonts in :root below.
    ------------------------------------------------------------ */
 :root {
-  --bg: #fbf8f1;          /* page background: warm cream */
-  --card: #ffffff;        /* cards and boxes */
-  --text: #1f2a24;        /* main text */
-  --muted: #69736b;       /* secondary text */
-  --line: #e9e3d6;        /* borders */
-  --accent: #2f7d5b;      /* main green */
-  --accent-soft: #e6f1ea; /* light green backgrounds */
-  --peach: #f4a76f;       /* friendly second colour */
-  --peach-soft: #fde9d8;  /* light peach backgrounds */
-  --open: #c4682c;
-  --open-bg: #fde9d8;
-  --answered: #2f7d5b;
-  --answered-bg: #e6f1ea;
+  --bg: #f3f5f8;          /* page background: cool light grey */
+  --card: #ffffff;        /* cards */
+  --text: #1a2233;        /* main text: navy charcoal */
+  --muted: #5e6878;       /* secondary text */
+  --line: #dbe2eb;        /* borders */
+  --accent: #2b4c7e;      /* main colour: slate blue */
+  --accent-soft: #e2e9f3; /* light blue backgrounds */
+  --box: #2b4c7e;         /* "What do you think?" box */
+  --box-text: #ffffff;
+  --peach: #7a1f2b;       /* second colour: burgundy */
+  --peach-soft: #f4e6e8;  /* light burgundy backgrounds */
+  --open: #7a1f2b;
+  --open-bg: #f4e6e8;
+  --answered: #2b4c7e;
+  --answered-bg: #e2e9f3;
 
   --heading: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
   --body: "DM Sans", system-ui, -apple-system, sans-serif;
-  --radius: 18px;
+  --radius: 16px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #171c19;
-    --card: #1e2521;
-    --text: #edf0ea;
-    --muted: #a3aca5;
-    --line: #2c352f;
-    --accent: #6cc79b;
-    --accent-soft: #1f3329;
-    --peach: #f4a76f;
-    --peach-soft: #3a2a1f;
-    --open: #f4b27f;
-    --open-bg: #3a2a1f;
-    --answered: #6cc79b;
-    --answered-bg: #1f3329;
+    --bg: #131822;
+    --card: #1a2130;
+    --text: #e7ebf2;
+    --muted: #9aa4b3;
+    --line: #273042;
+    --accent: #8eb0e3;
+    --accent-soft: #1e2a3e;
+    --box: #233a5e;
+    --box-text: #eef2f8;
+    --peach: #e07b89;
+    --peach-soft: #3a1f27;
+    --open: #ec909c;
+    --open-bg: #3a1f27;
+    --answered: #8eb0e3;
+    --answered-bg: #1e2a3e;
   }
 }
 
@@ -58,6 +62,8 @@ a:hover { color: var(--accent); }
 .wrap { max-width: 700px; margin: 0 auto; padding: 0 24px; }
 
 /* Header */
+body { border-top: 5px solid var(--accent); }
+.site-header { border-bottom: 1px solid var(--line); }
 .site-header .wrap {
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 12px; padding-top: 26px; padding-bottom: 26px;
@@ -68,7 +74,7 @@ a:hover { color: var(--accent); }
 }
 .site-title:hover { color: var(--text); }
 .sun {
-  width: 18px; height: 18px; border-radius: 50%;
+  width: 16px; height: 16px; border-radius: 50%;
   background: var(--peach); box-shadow: 0 0 0 5px var(--peach-soft);
   transition: transform 0.4s ease;
 }
@@ -98,7 +104,7 @@ h2 { font-size: 1.35rem; margin: 0 0 6px; }
   border-radius: 999px; font-size: 0.9rem !important; font-weight: 600;
 }
 mark {
-  color: var(--accent); background: linear-gradient(transparent 62%, var(--peach-soft) 62%);
+  color: var(--peach); background: linear-gradient(transparent 62%, var(--peach-soft) 62%);
   padding: 0 4px; border-radius: 4px;
 }
 
@@ -122,8 +128,9 @@ mark {
 .empty-state, .question-box {
   background: var(--accent-soft); border-radius: var(--radius); padding: 28px 30px;
 }
-.question-box { margin: 48px 0; }
-.question-box .note { margin: 10px 0 0; color: var(--muted); font-size: 0.95rem; }
+.question-box { margin: 48px 0; background: var(--box); color: var(--box-text); }
+.question-box .label { color: var(--box-text); opacity: 0.75; }
+.question-box .note { margin: 10px 0 0; color: var(--box-text); opacity: 0.8; font-size: 0.95rem; }
 .muted { color: var(--muted); }
 
 /* Buttons and filters */
@@ -143,7 +150,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--peach); outline
   background: var(--card); border: 1.5px solid var(--line); border-radius: var(--radius);
   padding: 24px 26px; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
 }
-.post-list li:hover { transform: translateY(-2px); border-color: var(--peach); box-shadow: 0 10px 24px -14px rgba(60, 50, 30, 0.35); }
+.post-list li:hover { transform: translateY(-2px); border-color: var(--accent); box-shadow: 0 10px 24px -14px rgba(30, 50, 90, 0.35); }
 .post-list h2 a { text-decoration: none; }
 .excerpt { margin: 0; color: var(--muted); }
 
