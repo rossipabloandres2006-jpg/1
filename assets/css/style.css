@@ -8,11 +8,8 @@
   --line: #e7e3dc;
   --accent: #b4462f;
   --soft: #f4f1ec;
-
-  --university: #8a3f6e;
-  --politics: #2f5d8a;
-  --life: #4c7a4a;
-  --economics: #a3672a;
+  --open: #b4462f;
+  --answered: #4c7a4a;
 
   --serif: "Newsreader", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, sans-serif;
@@ -26,10 +23,8 @@
     --line: #2d2b28;
     --accent: #e0765d;
     --soft: #1f1e1c;
-    --university: #d993bf;
-    --politics: #82aedb;
-    --life: #94c08f;
-    --economics: #dba66d;
+    --open: #e0765d;
+    --answered: #94c08f;
   }
 }
 
@@ -82,28 +77,20 @@ h2 { font-size: 1.45rem; margin: 0 0 8px; }
 }
 .question { font-family: var(--serif); font-size: 1.35rem; line-height: 1.4; margin: 0; }
 
-/* Topic tags */
-.tag {
-  font-family: var(--sans);
-  display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em;
-  text-transform: uppercase; color: var(--muted); margin-right: 10px;
+/* Course label and status badge */
+.course { font-weight: 600; color: var(--text); margin-right: 10px; }
+.status {
+  display: inline-block; font-family: var(--sans); font-size: 0.68rem; font-weight: 600;
+  letter-spacing: 0.06em; text-transform: uppercase; line-height: 1;
+  padding: 4px 8px; border-radius: 999px; border: 1px solid currentColor; margin-right: 10px;
 }
-.tag-university { color: var(--university); }
-.tag-politics  { color: var(--politics); }
-.tag-life      { color: var(--life); }
-.tag-economics { color: var(--economics); }
+.status-open     { color: var(--open); }
+.status-answered { color: var(--answered); }
 
 .meta { margin: 0 0 6px; font-size: 0.82rem; color: var(--muted); }
 
-/* Random question card */
-.random-question {
-  background: var(--soft); border-left: 3px solid var(--accent);
-  padding: 26px 28px; margin-bottom: 56px; border-radius: 2px;
-}
-.random-question .question { transition: opacity 0.25s ease; }
-.random-question .question.fading { opacity: 0; }
-.rq-footer { display: flex; align-items: center; gap: 16px; margin-top: 18px; flex-wrap: wrap; font-size: 0.9rem; }
-.rq-footer .tag { margin-right: auto; }
+/* Empty state */
+.empty-state { background: var(--soft); border-left: 3px solid var(--accent); padding: 26px 28px; }
 
 button {
   font: inherit; font-size: 0.88rem; cursor: pointer; color: var(--text);
@@ -139,13 +126,20 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
 .post-nav a { color: var(--muted); text-decoration: none; }
 .post-nav a:last-child { text-align: right; }
 
-/* Questions page */
-.question-group { margin-bottom: 44px; }
-.question-group h2 .tag { font-size: 0.8rem; }
-.question-list { padding-left: 22px; margin: 12px 0 0; }
-.question-list li { font-family: var(--serif); font-size: 1.18rem; margin-bottom: 16px; padding-left: 4px; }
-.question-list li::marker { color: var(--muted); font-family: var(--sans); font-size: 0.85rem; }
-.from { display: block; font-family: var(--sans); font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+.question-box .note { margin: 10px 0 0; color: var(--muted); font-size: 0.92rem; }
+.muted { color: var(--muted); }
+
+/* Courses page */
+.course-group { margin-bottom: 44px; }
+.course-group h2 { display: flex; align-items: baseline; gap: 10px; }
+.count { font-family: var(--sans); font-size: 0.85rem; font-weight: 500; color: var(--muted); }
+.question-list { list-style: none; padding: 0; margin: 12px 0 0; }
+.question-list li {
+  font-family: var(--serif); font-size: 1.18rem; padding: 12px 0; border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+}
+.question-list a { text-decoration: none; }
+.question-list .status { flex-shrink: 0; margin-right: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

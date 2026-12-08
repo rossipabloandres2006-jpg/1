@@ -10,12 +10,11 @@ permalink: /about/
 Hi, I'm **Your Name**. I study **Economics & Business Economics at Utrecht University**
 in the Netherlands, with a minor in data science.
 
-This blog is about that experience: what it's really like to study economics at a Dutch
-university, from the courses and the teaching style to daily life in Utrecht. If you're
-thinking about studying here, I hope it gives you an honest picture.
+Every day in my courses I run into questions I can't fully answer: a model that doesn't
+quite convince me, a concept that only half makes sense, an assumption that seems too
+convenient. Usually those doubts disappear into my notes. Here I write them down instead.
 
-Studying economics also means running into questions that don't have a clean answer, about
-**politics**, **life** and the **economy** itself. I write those down here too. I'm not trying
-to convince anyone, just to think more clearly. If a post makes you disagree, good.
+Soon you'll be able to answer these questions and open debates about them. Until then,
+this is my public notebook of things I'm still trying to figure out.
 
 </div>

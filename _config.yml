@@ -4,23 +4,15 @@
 title: daylife
 author: Your Name
 description: >-
-  An economics student at Utrecht University writing about studying in the
-  Netherlands, and the tricky questions about politics, life and economics behind it.
+  The questions and doubts I run into every day while studying
+  Economics & Business Economics at Utrecht University.
+tagline: >-
+  The questions and doubts I run into every day in my Economics &amp; Business Economics
+  courses at Utrecht University. Soon you'll be able to answer them and start debates.
 
 # Leave empty when the site is served from the root of a domain.
 # On GitHub Pages for a repository called "1", it is "/1".
 baseurl: ""
-
-tagline: >-
-  Notes from studying Economics &amp; Business Economics at Utrecht University,
-  and the tricky questions that come with it. No easy answers here, only better questions.
-
-# The categories you write about (used for the filter buttons)
-topics:
-  - university
-  - politics
-  - life
-  - economics
 
 permalink: /:year/:month/:title/
 markdown: kramdown

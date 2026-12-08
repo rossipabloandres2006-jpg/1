@@ -1,0 +1,5 @@
+<p class="meta">
+  {% if include.post.course %}<span class="course">{{ include.post.course }}</span>{% endif %}
+  <span class="status status-{{ include.post.status | default: 'open' }}">{{ include.post.status | default: 'open' }}</span>
+  <time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%b %-d, %Y' }}</time>
+</p>

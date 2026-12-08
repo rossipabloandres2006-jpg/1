@@ -1,0 +1,26 @@
+---
+layout: default
+title: Courses
+permalink: /courses/
+---
+<section class="intro">
+  <h1>Questions by course</h1>
+  <p>Every question comes from something I'm studying. Here they are, grouped by course.</p>
+</section>
+
+{% assign courses = site.posts | group_by: "course" | sort: "name" %}
+{% for c in courses %}
+<section class="course-group">
+  <h2>{{ c.name | default: "Other" }} <span class="count">{{ c.items.size }}</span></h2>
+  <ul class="question-list">
+    {% for post in c.items %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="status status-{{ post.status | default: 'open' }}">{{ post.status | default: 'open' }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% else %}
+<p class="muted">No questions yet.</p>
+{% endfor %}

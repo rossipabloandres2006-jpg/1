@@ -3,10 +3,7 @@ layout: default
 ---
 <article class="post">
   <header class="post-header">
-    <p class="meta">
-      {% for c in page.categories %}<span class="tag tag-{{ c }}">{{ c }}</span>{% endfor %}
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
-    </p>
+    {% include post-meta.html post=page %}
     <h1>{{ page.title }}</h1>
   </header>
 
@@ -14,12 +11,11 @@ layout: default
     {{ content }}
   </div>
 
-  {% if page.question %}
   <aside class="question-box">
-    <p class="label">The tricky question</p>
-    <p class="question">{{ page.question }}</p>
+    <p class="label">Your answer</p>
+    <p class="question">Answers and debates are coming soon.</p>
+    <p class="note">Soon you'll be able to answer this question and discuss it with other readers right here.</p>
   </aside>
-  {% endif %}
 
   <nav class="post-nav">
     {% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}

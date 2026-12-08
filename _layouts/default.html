@@ -15,8 +15,8 @@
     <div class="wrap">
       <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
       <nav>
-        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Writing</a>
-        <a href="{{ '/questions/' | relative_url }}" {% if page.url == '/questions/' %}aria-current="page"{% endif %}>Questions</a>
+        <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Questions</a>
+        <a href="{{ '/courses/' | relative_url }}" {% if page.url == '/courses/' %}aria-current="page"{% endif %}>Courses</a>
         <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
       </nav>
     </div>
@@ -28,7 +28,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>© {{ site.time | date: '%Y' }} {{ site.author }}. Disagreeing is encouraged.</p>
+      <p>© {{ site.time | date: '%Y' }} {{ site.author }}. Questions, doubts and disagreement welcome.</p>
     </div>
   </footer>
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
