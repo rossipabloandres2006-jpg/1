@@ -1,4 +1,4 @@
-# Assume a Can Opener
+# EconDoubts
 
 A minimal blog for the questions and doubts I run into every day while studying
 Economics & Business Economics at Utrecht University. Later, readers will be able to
