@@ -1,0 +1,13 @@
+name,age,major,study_hours,exam_score,passed
+Ana,20,Data Science,12,88,TRUE
+Bruno,22,Economics,5,61,TRUE
+Carla,21,Data Science,15,93,TRUE
+Diego,23,Biology,3,48,FALSE
+Elena,19,Economics,8,72,TRUE
+Felipe,24,Biology,6,55,FALSE
+Gabriela,20,Data Science,10,81,TRUE
+Hugo,22,Economics,2,39,FALSE
+Isabel,21,Biology,9,77,TRUE
+Javier,20,Data Science,14,90,TRUE
+Lucia,23,Economics,7,66,TRUE
+Martin,21,Biology,11,84,TRUE

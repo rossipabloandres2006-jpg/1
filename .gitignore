@@ -1,0 +1,14 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj.user
+
+# Generated output (plots, reports)
+output/*
+!output/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
