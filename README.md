@@ -43,8 +43,8 @@ There's a full example in `_drafts/example-question.md`. Files in `_drafts/` are
    Change visibility** (or use GitHub Pro).
 2. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**,
    pick the branch that holds the site and the `/ (root)` folder, then **Save**.
-3. In `_config.yml`, set `baseurl: "/1"` (the repository's name).
-4. After a minute or two the site is live at `https://<your-username>.github.io/1/`.
+3. After a minute or two the site is live at https://econdoubts.online (custom domain,
+   set in **Settings → Pages → Custom domain** and saved in the `CNAME` file).
 
 ## Preview on your computer (optional)
 

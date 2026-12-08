@@ -11,9 +11,9 @@ tagline: >-
   courses at Utrecht University. Soon you'll be able to answer them and start debates.
 
 # Leave empty when the site is served from the root of a domain.
-# On GitHub Pages for a repository called "1", it is "/1".
-baseurl: "/1"
-url: "https://rossipabloandres2006-jpg.github.io"
+# With the custom domain econdoubts.online it stays empty.
+baseurl: ""
+url: "https://econdoubts.online"
 
 permalink: /:year/:month/:title/
 markdown: kramdown
